@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ORACLE_MIGRATION
+    schema: RAW
+    tables:
+      - name: raw_employees
+      - name: raw_departments
+      - name: raw_jobs 
